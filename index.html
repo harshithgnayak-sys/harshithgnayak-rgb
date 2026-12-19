@@ -1,1 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harshith G Nayak | Personal Trainer</title>
+<meta name="description" content="Personal training and online coaching. Strength, fat loss and healthy habits that last.">
+<style>
+  :root{--bg:#0f1115;--card:#181b22;--text:#f2f4f8;--muted:#9aa3b2;--accent:#ff5a1f;--line:#262a33}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(15,17,21,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .logo{font-weight:800;letter-spacing:.5px}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:20px;list-style:none;font-size:.95rem;color:var(--muted)}
+  nav ul a:hover{color:var(--text)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 24px;border-radius:8px;font-weight:700;border:0;cursor:pointer;font-size:1rem}
+  .btn:hover{filter:brightness(1.1)}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+  .hero{padding:90px 0 70px;text-align:center}
+  .hero h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.1;margin-bottom:16px}
+  .hero h1 em{color:var(--accent);font-style:normal}
+  .hero p{color:var(--muted);max-width:560px;margin:0 auto 28px;font-size:1.1rem}
+  .hero .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  section{padding:60px 0}
+  h2{font-size:1.9rem;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .icon{font-size:1.8rem;margin-bottom:10px}
+  .price{font-size:2rem;font-weight:800;margin:8px 0}
+  .price small{font-size:.9rem;color:var(--muted);font-weight:400}
+  .card ul{list-style:none;margin:14px 0 20px;color:var(--muted);font-size:.95rem}
+  .card li::before{content:"✓ ";color:var(--accent)}
+  .card.featured{border-color:var(--accent)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:18px;text-align:center}
+  .stats b{display:block;font-size:2rem;color:var(--accent)}
+  .stats span{color:var(--muted);font-size:.9rem}
+  .quote{font-style:italic}
+  .quote footer{margin-top:12px;font-style:normal;font-size:.85rem;color:var(--muted)}
+  form{display:grid;gap:12px;max-width:520px}
+  input,select,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+  footer.site{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
+  @media(max-width:600px){nav ul{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#" class="logo">HARSHITH<span> G NAYAK</span></a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <h1>Get stronger. Feel better. <em>Stay consistent.</em></h1>
+      <p>Personalised training and coaching for real people with busy lives. In person or online.</p>
+      <div class="btns">
+        <a class="btn" href="#contact">Book a free consult</a>
+        <a class="btn ghost" href="#services">See services</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap stats">
+      <div><b>8+</b><span>Years coaching</span></div>
+      <div><b>300+</b><span>Clients trained</span></div>
+      <div><b>NASM</b><span>Certified</span></div>
+      <div><b>4.9★</b><span>Client rating</span></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p class="sub">Replace this with your story.</p>
+      <p style="max-width:700px;color:var(--muted)">I'm Harshith, a personal trainer focused on strength, mobility and sustainable fat loss. No crash diets, no gimmicks. Just a clear plan, good coaching and accountability that fits your schedule.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Services</h2>
+      <p class="sub">Pick what fits your goals.</p>
+      <div class="grid">
+        <div class="card"><div class="icon">🏋️</div><h3>1-on-1 Training</h3><p>Hands-on sessions built around your goals, level and any injuries.</p></div>
+        <div class="card"><div class="icon">📱</div><h3>Online Coaching</h3><p>Custom programs, weekly check-ins and form reviews from anywhere.</p></div>
+        <div class="card"><div class="icon">🥗</div><h3>Nutrition Guidance</h3><p>Simple, flexible eating habits. No extreme restriction.</p></div>
+        <div class="card"><div class="icon">👥</div><h3>Small Group Classes</h3><p>Motivating sessions with friends or a community.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <h2>Pricing</h2>
+      <p class="sub">Example prices. Edit to match yours.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Starter</h3>
+          <div class="price">₹3,000<small> /month</small></div>
+          <ul><li>Custom workout plan</li><li>Monthly check-in</li><li>Email support</li></ul>
+          <a class="btn ghost" href="#contact">Get started</a>
+        </div>
+        <div class="card featured">
+          <h3>Pro Coaching</h3>
+          <div class="price">₹8,000<small> /month</small></div>
+          <ul><li>Everything in Starter</li><li>Weekly check-ins</li><li>Nutrition guidance</li><li>Chat support</li></ul>
+          <a class="btn" href="#contact">Get started</a>
+        </div>
+        <div class="card">
+          <h3>In-Person</h3>
+          <div class="price">₹1,200<small> /session</small></div>
+          <ul><li>1-on-1 training</li><li>Form coaching</li><li>Flexible booking</li></ul>
+          <a class="btn ghost" href="#contact">Get started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Client stories</h2>
+      <p class="sub">Replace with real testimonials (with permission).</p>
+      <div class="grid">
+        <div class="card quote">"Sample testimonial. Lost weight and gained confidence."<footer>Client name</footer></div>
+        <div class="card quote">"Sample testimonial. Finally a plan I can stick to."<footer>Client name</footer></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Book a free consult</h2>
+      <p class="sub">Tell me your goals and I'll get back within 24 hours. Or email <a href="mailto:harshithgnayak@gmail.com" style="color:var(--accent)">harshithgnayak@gmail.com</a> or DM <a href="https://instagram.com/h_a_r_s_h_i_t_h_x_7" target="_blank" rel="noopener" style="color:var(--accent)">@h_a_r_s_h_i_t_h_x_7</a>.</p>
+      <!-- Create a free form at formspree.io and replace YOUR_FORM_ID -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input name="name" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <select name="goal">
+          <option>Lose fat</option><option>Build muscle</option><option>Improve fitness</option><option>Other</option>
+        </select>
+        <textarea name="message" rows="4" placeholder="Anything else?"></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">© <span id="y"></span> Harshith G Nayak · <a href="https://instagram.com/h_a_r_s_h_i_t_h_x_7" target="_blank" rel="noopener">Instagram @h_a_r_s_h_i_t_h_x_7</a> · <a href="mailto:harshithgnayak@gmail.com">harshithgnayak@gmail.com</a></div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
 
